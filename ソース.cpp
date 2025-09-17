@@ -63,4 +63,7 @@ int main(){
 	std::cout << MeanCast<Mean>(16) << std::endl;
 	std::cout << MeanCast<Mean,Mean::Second>(128) << std::endl;
 
+	//using namespace Mean;
+	//std::cout << MeanCast<Mean,Last>(128) << std::endl;
+	return 0;
 }
